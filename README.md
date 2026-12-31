@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="mailto:mishrapiyush2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://linkedin.com/in/piyush-mishra-01"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/piyush-mishra-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/piyush-mishra-01"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <img src="https://komarev.com/ghpvc/?username=piyush-mishra-01&style=for-the-badge&color=0e75b6" alt="Profile views"/>
 </p>
@@ -107,9 +107,9 @@ Make sure you have created .github/workflows/snake.yml and run it manually.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piyush-mishra-01&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=piyush-mishra-01&theme=tokyonight" alt="GitHub stats" height="170"/>
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyush-mishra-01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyush-mishra-01&theme=tokyonight" alt="Top languages" height="170"/>
 </div>
 
 <br/>
