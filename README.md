@@ -107,9 +107,9 @@ Make sure you have created .github/workflows/snake.yml and run it manually.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=piyush-mishra-01&theme=tokyonight" alt="GitHub stats" height="170"/>
+  <img src="https://raw.githubusercontent.com/piyush-mishra-01/piyush-mishra-01/output/stats.svg" alt="GitHub stats" height="170"/>
   &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyush-mishra-01&theme=tokyonight" alt="Top languages" height="170"/>
+  <img src="https://raw.githubusercontent.com/piyush-mishra-01/piyush-mishra-01/output/languages.svg" alt="Top languages" height="170"/>
 </div>
 
 <br/>
